@@ -1,0 +1,9 @@
+### Stackage
+
+* [清华 Stackage 镜像使用说明](https://zhuanlan.zhihu.com/p/25005809)
+* [清华 Stackage 镜像使用帮助](https://mirror.tuna.tsinghua.edu.cn/help/stackage/)
+* [中国科大 Stackage 镜像](http://mirrors.ustc.edu.cn/help/stackage.html)
+
+### Hackage 
+
+* [Hackage 镜像使用帮助](https://mirror.tuna.tsinghua.edu.cn/help/hackage/)
