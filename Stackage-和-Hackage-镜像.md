@@ -6,4 +6,4 @@
 
 ### Hackage 
 
-* [Hackage 镜像使用帮助](https://mirror.tuna.tsinghua.edu.cn/help/hackage/)
+* [清华 Hackage 镜像使用帮助](https://mirror.tuna.tsinghua.edu.cn/help/hackage/)
