@@ -1,4 +1,4 @@
-original: https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md
+[original](https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md)
 
 author: Dmitrii Kovanikov
 
