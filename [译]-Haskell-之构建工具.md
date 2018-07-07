@@ -338,7 +338,7 @@ recommend this podcast:
 Even if you are only interested in using `stack` you should read the `cabal`
 section first, as I will refer to it in some parts.
 
-### Installation
+### 安装
 
 You can find instructions for how to build `stack` at the beginning of the
 `stack` documentation:
@@ -362,7 +362,7 @@ For Windows, you can download the official binary directly from the website:
 
 * [https://docs.haskellstack.org/en/stable/install_and_upgrade/#windows](https://docs.haskellstack.org/en/stable/install_and_upgrade/#windows)
 
-### Project initialization
+### 初始化项目
 
 To create a new project named `stack-example` you run:
 
