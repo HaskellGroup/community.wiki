@@ -1,8 +1,9 @@
----
-title: "Haskell: Build Tools"
+original: https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md
+
 author: Dmitrii Kovanikov
+
 tags: haskell, stack, cabal, build-tools, tutorial
----
+
 # Haskell: Build Tools
 
 This blog post describes the two main ways of managing and building Haskell
