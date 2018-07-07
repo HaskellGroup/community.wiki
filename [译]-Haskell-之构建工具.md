@@ -2,16 +2,14 @@
 
 author: Dmitrii Kovanikov
 
-tags: haskell, stack, cabal, build-tools, tutorial
-
 # Haskell: Build Tools
 
 该文描述了两种管理和构建 Haskell 项目的主要方式，分别是使用 `cabal` 和 `stack` 构建工具。
-该文无意取代两者任一之文档，亦非想囊括涵盖所有构建 Haskell 项目的方式方法。而是意图竭尽所能地
-给予初学者在如何创建以及构建一个简单的项目时以明确的操作步骤。目标是消除其迷思，尤以初涉 Haskell 者为要。
+该文无意取代两者任一之文档，亦非想囊括涵盖所有构建 Haskell 项目的方式方法。
+而是意图竭尽所能地给予初学者在如何创建以及构建一个简单的项目时以明确的操作步骤。目标是消除其迷思，尤以初涉 Haskell 者为要。
 但文档对于获取深层次的理解最有裨益，所以偶尔你也需要一些更直给的内容把事情搞定。
 
-## Introduction
+## 简介
 
 Haskell is a compiled programming language that also has an interpreter. The
 interpreter allows you to experiment with packages, like those from
@@ -56,7 +54,7 @@ The word `cabal` in Haskell is semantically overloaded. In Haskell,  `cabal` can
 In this blog post when I use the word `cabal` I mean `cabal-install`. Otherwise
 I will specify it explicitly.
 
-### Installation
+### 安装
 
 #### Ubuntu
 
@@ -117,7 +115,7 @@ As an alternative you can `chocolatey`, a package manager for Windows:
 
 * [https://chocolatey.org/packages/ghc](https://chocolatey.org/packages/ghc)
 
-### Project initialization
+### 初始化项目
 
 To create a new project you can run the `cabal init` command. Cabal will then
 guide you through the interactive process, and ask you several questions
@@ -135,7 +133,7 @@ for you much more than what `cabal init` can, and it won’t ask you any redunda
 question. However, you probably should just use `cabal init` for your first
 Haskell project because `summoner` requires installation to be done first.
 
-### Project structure
+### 项目结构
 
 If you’ve chosen to create `cabal-example` with `src` as a directory
 
@@ -158,7 +156,7 @@ cabal-example/
 code under the `src/` folder. Don’t worry about the `Setup.hs` file as it is not
 needed most of the time. You can ignore it or even delete it.
 
-### Building the project
+### 构建项目
 
 To build your project, you need to have some code. Let's create a `Dummy.hs`
 file inside the `src/` directory with the following content:
@@ -219,7 +217,7 @@ $ cabal new-build
 > `new-` prefixed commands). Old commands will be replaced by new ones in
 > `cabal-3.0` and this prefix will be removed.
 
-### Adding dependency
+### 添加依赖
 
 All dependencies should be specified under `build-depends` field in the `.cabal`
 file. By default, every new package has the `base` library as a dependency. But
@@ -280,7 +278,7 @@ $
 You probably won't see the same exact numbers as output for the `dice` function.
 But there's a `1/36` chance you will.
 
-### Adding executable
+### 添加可执行文件
 
 Evaluating functions in REPL is really fun! But usually programs are implemented
 to be used as executables later. As I mentioned earlier Haskell is a compiled
@@ -392,7 +390,7 @@ automatically create a GitHub repository for your new project, so it is
 somewhere in between the `cabal init` and `stack` templates, but with some extra
 features.
 
-### Project structure
+### 项目结构
 
 The directory hierarchy for the default `stack` template looks like this:
 
@@ -430,7 +428,7 @@ get some extra features like automatic modules discovery. `hpack` then generates
 a `.cabal` file using information from `package.yaml`. But if you don't want to
 deal with `hpack` for now you can just delete `package.yaml` file.
 
-### Building project
+### 构建项目
 
 Use the following command to build the project including `library`, `executable`
 and `test-suite` stanzas, and run tests as well.
@@ -459,7 +457,7 @@ resolver: lts-11.14
 > redundant stuff. You can safely delete everything except this one line, unless
 > you need some more advanced usage.
 
-### Adding dependency
+### 添加依赖
 
 Adding dependency for `stack` is almost the same as for `cabal`: you just add
 the library you want to the `build-depends` field.
@@ -483,7 +481,7 @@ need to add the library and its version to the `extra-deps` field inside
 `stack.yaml`.
 [See example here](https://github.com/kowainik/summoner/blob/21c4bbf2888b232ee8937e0d880cb438d9514d81/stack.yaml#L3-L5).
 
-### REPL & executables
+### REPL 及可执行文件
 
 You can use `stack repl` command to launch the `ghci` inside your project.
 
@@ -493,14 +491,14 @@ Use the following command to run a specific executable stanza:
 $ stack exec name-of-my-executable
 ```
 
-## Conclusion
+## 结论
 
 In conclusion, I want to say that workflows for `cabal` and `stack` might look
 very similar, but the ideas behind them are different. I recommend you to try
 both before sticking to one tool. And I hope the instructions above will help
 you to get started with creating Haskell projects!
 
-## Other
+## 补充
 
 Useful addition to `cabal` and `stack` in terms of building tools is `nix`.
 [Nix](https://nixos.org/nix/) is also a very popular choice but it's not yet
@@ -515,3 +513,5 @@ can check the following repositories:
 * [phischu/fragnix](https://github.com/phischu/fragnix)
 * [nmattia/snack](https://github.com/nmattia/snack)
 * [mrkgnao/rien](https://github.com/mrkgnao/rien)
+
+tags: haskell, stack, cabal, build-tools, tutorial
