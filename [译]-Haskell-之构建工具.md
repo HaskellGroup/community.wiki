@@ -6,14 +6,10 @@ tags: haskell, stack, cabal, build-tools, tutorial
 
 # Haskell: Build Tools
 
-This blog post describes the two main ways of managing and building Haskell
-projects: using the `cabal` and `stack` build tools. The blog post doesn't try
-to replace documentation for any of the building tools, nor does it try to cover
-all possible ways to build a Haskell project. Rather, it tries to give beginners
-step by step instructions on how to create and build a simple project. The goal
-is to reduce the confusion, especially for those who have just started working
-with Haskell. While documentation is good to gain a deep understanding,
-sometimes you just need things to be done straight away.
+该文描述了两种管理和构建 Haskell 项目的主要方式，分别是使用 `cabal` 和 `stack` 构建工具。
+该文无意取代两者任一之文档，亦非想囊括涵盖所有构建 Haskell 项目的方式方法。而是意图竭尽所能地
+给予初学者在如何创建以及构建一个简单的项目时以明确的操作步骤。目标是消除其迷思，尤以初涉 Haskell 者为要。
+但文档对于获取深层次的理解最有裨益，所以偶尔你也需要一些更直给的内容把事情搞定。
 
 ## Introduction
 
