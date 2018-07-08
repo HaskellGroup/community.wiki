@@ -16,7 +16,7 @@ Haskell 是一门编译型语言，而同时也有自己的解释器。使用解
 也可以在一个叫做 `ghci` 的交互式的 REPL 环境下操作。但是对于一些大项目而言，最好还是把源代码按照模块的方式来进行组织，
 这样更有利于维护。像 `cabal` 和 `stack` 这样的构建工具就是帮助你管理该构建过程的。
 
-Hackage 上有着大量的库，你并不一定会顺利地就找到所需要的那个合适的函数。幸运的是你可以使用 [hoogle](https://hoogle.haskell.org/) 通过名称或类型进行搜索。即便如此 Haskell 又有多个构建工具，而选择用其中哪一个也是一个头痛的问题。本文会重点讲述这其中的两个工具：
+Hackage 上有着大量的库，你并不一定会顺利地就找到所需要的那个合适的函数。幸运的是你可以使用 [hoogle](https://hoogle.haskell.org/) 通过名称或类型进行搜索。即便如此，Haskell 又有多个构建工具，而选择用其中哪一个也是一个头痛的问题。本文会重点讲述这其中的两个工具：
 
 1. `cabal-install`
     * 文档: [https://www.haskell.org/cabal/users-guide/](https://www.haskell.org/cabal/users-guide/)
