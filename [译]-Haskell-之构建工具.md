@@ -37,20 +37,19 @@ Hackage 上有着大量的库，你并不一定会顺利地就找到所需要的
 3. Haskell 的一个库 [`Cabal`](http://hackage.haskell.org/package/Cabal)
    * 一个库， `cabal-install` 用其对 `.cabal` 格式文件实现了一个解析器
 
-**PLEASE DON'T USE THE WORD "CABAL" WITHOUT CONTEXT!**
+**务请不要在没有上下文的情况下使用 "CABAL" 一词！**
 
-In this blog post when I use the word `cabal` I mean `cabal-install`. Otherwise
-I will specify it explicitly.
+在本文中，当我没有明确指明时，`cabal` 则是指 `cabal-install`。
 
 ### 安装
 
 #### Ubuntu
 
-The latest `cabal` and `ghc` can both be installed through `hvr/ghc` PPA:
+最新版本的 `cabal` 和 `ghc` 都可以通过 `hvr/ghc` PPA 来安装：
 
 * [https://launchpad.net/~hvr/+archive/ubuntu/ghc](https://launchpad.net/~hvr/+archive/ubuntu/ghc)
 
-Use the following commands for installation:
+使用如下命令进行安装：
 
 ```shell
 $ sudo add-apt-repository ppa:hvr/ghc
