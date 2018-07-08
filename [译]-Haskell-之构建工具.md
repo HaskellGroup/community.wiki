@@ -11,29 +11,20 @@ author: Dmitrii Kovanikov
 
 ## 简介
 
-Haskell is a compiled programming language that also has an interpreter. The
-interpreter allows you to experiment with packages, like those from
-[Hackage](https://hackage.haskell.org/) (Haskell central packages repository),
-in a small single file or even in the interactive REPL called `ghci`. But for
-big projects, it's better to organize the source code into modules as it will
-help with maintainability. Build tools like `cabal` and `stack` can help you
-manage the building process.
+Haskell 是一门编译型语言，而同时也有自己的解释器。使用解释器你可以对 [Hackage](https://hackage.haskell.org/) 
+(Haskell 集中包管理仓库) 中的一些包进行实验。这既可以在一个小的单个文件中进行，
+也可以在一个叫做 `ghci` 的交互式的 REPL 环境下操作。但是对于一些大项目而言，最好还是把源代码按照模块的方式来进行组织，
+这样更有利于维护。像 `cabal` 和 `stack` 这样的构建工具就是帮助你管理该构建过程的。
 
-Hackage has a lot of libraries and finding the function you need can be
-frustrating. Luckily, you can use [hoogle](https://hoogle.haskell.org/) to
-search by name or type. Even then there are several build tools for Haskell and
-deciding which one to use can be difficult. This blog post focuses on two such
-tools:
+Hackage 上有着大量的库，你并不一定会顺利地找到你需要的合适的函数。幸运的是你可以使用 [hoogle](https://hoogle.haskell.org/) 通过名称或类型进行搜索。即便如此 Haskell 又有多个构建工具，而选择用其中哪一个也是一个头痛的问题。本文会重点讲述这其中的两个工具：
 
 1. `cabal-install`
-    * Documentation: [https://www.haskell.org/cabal/users-guide/](https://www.haskell.org/cabal/users-guide/)
+    * 文档: [https://www.haskell.org/cabal/users-guide/](https://www.haskell.org/cabal/users-guide/)
 2. `stack`
-    * Documentation: [https://docs.haskellstack.org/en/stable/README/](https://docs.haskellstack.org/en/stable/README/)
+    * 文档: [https://docs.haskellstack.org/en/stable/README/](https://docs.haskellstack.org/en/stable/README/)
 
-These tools are chosen because they are the most popular and mature. I won't
-make any claim on which one is better, instead I will give you an overall idea
-of what the package development looks like for each of them. Hopefully, by the
-end of this post you will be able to choose which approach fits you more.
+之所以选择这俩是因为它们最为流行的同时也很成熟。我不会冒然说其中哪一个更好，而是会告诉你两者在包开发过程中的整体思路是怎样的。
+很希望在阅读完本文后你能自己选择哪一个更适合你。
 
 ## Cabal
 
