@@ -16,7 +16,7 @@ Haskell 是一门编译型语言，而同时也有自己的解释器。使用解
 也可以在一个叫做 `ghci` 的交互式的 REPL 环境下操作。但是对于一些大项目而言，最好还是把源代码按照模块的方式来进行组织，
 这样更有利于维护。像 `cabal` 和 `stack` 这样的构建工具就是帮助你管理该构建过程的。
 
-Hackage 上有着大量的库，你并不一定会顺利地找到你需要的合适的函数。幸运的是你可以使用 [hoogle](https://hoogle.haskell.org/) 通过名称或类型进行搜索。即便如此 Haskell 又有多个构建工具，而选择用其中哪一个也是一个头痛的问题。本文会重点讲述这其中的两个工具：
+Hackage 上有着大量的库，你并不一定会顺利地就找到所需要的那个合适的函数。幸运的是你可以使用 [hoogle](https://hoogle.haskell.org/) 通过名称或类型进行搜索。即便如此 Haskell 又有多个构建工具，而选择用其中哪一个也是一个头痛的问题。本文会重点讲述这其中的两个工具：
 
 1. `cabal-install`
     * 文档: [https://www.haskell.org/cabal/users-guide/](https://www.haskell.org/cabal/users-guide/)
@@ -24,21 +24,18 @@ Hackage 上有着大量的库，你并不一定会顺利地找到你需要的合
     * 文档: [https://docs.haskellstack.org/en/stable/README/](https://docs.haskellstack.org/en/stable/README/)
 
 之所以选择这俩是因为它们最为流行的同时也很成熟。我不会冒然说其中哪一个更好，而是会告诉你两者在包开发过程中的整体思路是怎样的。
-很希望在阅读完本文后你能自己选择哪一个更适合你。
+很希望在阅读完本文后你能自己选择更适合你的那一个。
 
 ## Cabal
 
-The word `cabal` in Haskell is semantically overloaded. In Haskell,  `cabal` can refer to:
+`cabal` 这个词在 Haskell 中算是在语意上进行重载了。在 Haskell 中，`cabal` 可以指：
 
 1. `cabal-install`
-   * The build tool for Haskell projects.
-2. Format of files with extension `.cabal`
-   * The configuration (modules, dependencies, metadata) of a package
-     `foo` must be written in a file called `foo.cabal` with a special syntax
-     that can be read by `cabal-install`.
-3. Haskell library [`Cabal`](http://hackage.haskell.org/package/Cabal)
-   * This is a library used by `cabal-install` that implements a parser for the
-     `.cabal` file format.
+   * Haskell 项目的构建工具
+2. 以 `.cabal` 为后缀的文件格式
+   * 比如 `foo` 这个包其配置信息(模块、依赖、元信息等) 必须被写入一个叫做 `foo.cabal` 的文件，且使用符合 `cabal-install` 命令可读的特定语法
+3. Haskell 的一个库 [`Cabal`](http://hackage.haskell.org/package/Cabal)
+   * 一个库， `cabal-install` 用其对 `.cabal` 格式文件实现了一个解析器
 
 **PLEASE DON'T USE THE WORD "CABAL" WITHOUT CONTEXT!**
 
