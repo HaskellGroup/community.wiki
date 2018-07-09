@@ -57,10 +57,9 @@ $ sudo apt update
 $ sudo apt install ghc-8.4.3 cabal-install-head
 ```
 
-> **NOTE:** It's best to install `cabal` HEAD since it has better support for
-> the commands we will use to build projects with `cabal`.
+> **注意:** 最好还是要安装 `cabal` HEAD 的版本，因其对我们接下来将用到的使用 `cabal` 来构建项目的命令有更好的支持。
 
-You can check the versions of the installed binaries like so:
+你可以如下这般来检查一番安装好的这些预编译二进制的版本：
 
 ```shell
 $ /opt/ghc/bin/ghc --version
@@ -70,8 +69,7 @@ cabal-install version 2.3.0.0
 compiled using version 2.3.0.0 of the Cabal library
 ```
 
-To make development easier, you can also add those binaries to your `$PATH`
-environment variable.
+为了使开发时操作起来更方便，你还是要把这些二进制可执行文件加入到当前 `$PATH` 环境变量里：
 
 ```shell
 $ echo 'export PATH="$PATH:/opt/ghc/bin"' >> ~/.profile
@@ -80,45 +78,36 @@ $ . ~/.profile
 
 #### Mac OS
 
-To get `cabal` for Mac Os you can just use [`brew`](https://brew.sh/):
+在 macOS 上获取 `cabal` 命令的话还是使用 [`brew`](https://brew.sh/) 就好：
 
 ```
 $ brew install ghc cabal-install
 ```
-
-If you want to work with multiple GHC versions on macOS, you may find neat
-`haskell-on-macos.py` script useful:
+如果你想在 macOS 上使用多个版本的 GHC，你会发现这个精炼的 `haskell-on-macos.py` 脚本很好用：
 
 * [https://haskell.futurice.com/](https://haskell.futurice.com/)
 
 #### Windows
 
-The easiest way to install `cabal` and `ghc` for Windows is to install the
-Haskell Platform, which you can do following the instructions at:
+对于 Windows 的话安装 `cabal` 以及 `ghc` 最简便的方式是安装 Haskell Platform，你可以按照如下链接中的指南进行安装：
 
 * [https://www.haskell.org/platform/](https://www.haskell.org/platform/)
 
-As an alternative you can `chocolatey`, a package manager for Windows:
+另外你也可以使用 `chocolatey`, 一个针对 Windows 的包管理器：
 
 * [https://chocolatey.org/packages/ghc](https://chocolatey.org/packages/ghc)
 
 ### 初始化项目
 
-To create a new project you can run the `cabal init` command. Cabal will then
-guide you through the interactive process, and ask you several questions
-regarding the structure of your project.
+通过运行 `cabal init` 命令来初始化一个新的项目。Cabal 将通过一个交互式过程来指引你操作，同时会问你几个有关项目目录结构方面的问题。
 
 ```shell
-$ mkdir cabal-example # create project directory
-$ cd cabal-example    # go into this directory
-$ cabal init          # initialize project in this directory
+$ mkdir cabal-example # 创建项目目录
+$ cd cabal-example    # 进入到该文件夹
+$ cabal init          # 在该目录下初始化项目
 ```
 
-As an alternative, you can use the
-[`summoner`](https://github.com/kowainik/summoner) tool. `summoner` can generate
-for you much more than what `cabal init` can, and it won’t ask you any redundant
-question. However, you probably should just use `cabal init` for your first
-Haskell project because `summoner` requires installation to be done first.
+作为替代方案，你也可以选择 [`summoner`](https://github.com/kowainik/summoner) 这个工具。`summoner` 会为你生成比 `cabal init` 命令更多的内容，而且还不会问你一些啰嗦的问题。或许你的第一个 Haskell 项目还是用 `cabal init` 比较好，因为 `summoner` 毕竟还是需要先安装好才能用的。
 
 ### 项目结构
 
