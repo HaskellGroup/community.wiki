@@ -228,10 +228,6 @@ $
 
 ### 添加可执行文件
 
-Evaluating functions in REPL is really fun! But usually programs are implemented
-to be used as executables later. As I mentioned earlier Haskell is a compiled
-language so you can have native binary. To do this you need to add `executable`
-to the `.cabal` file.
 在 REPL 下执行函数可谓其乐无穷啊！但程序通常都是实现成可执行文件的形式以做后用。前面也提到了 Haskell 是可编译语言，所以你可以生成原生的二进制文件。为此你需要在 `.cabal` 文件中添加 `executable` 配置。
 
 > **提示:** 在 cabal 格式规范中，诸如 `library`, `executable` 及其它的这些顶级区域部分的配置被称作 _stanza_。
