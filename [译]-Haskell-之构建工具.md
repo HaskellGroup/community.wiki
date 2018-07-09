@@ -310,19 +310,11 @@ $ stack new stack-example
 
 * [commercialhaskell/stack-templates](https://github.com/commercialhaskell/stack-templates)
 
-Alternatively you can use the [`summoner`](https://github.com/kowainik/summoner)
-tool to create your projects. Any `stack` template describes a static project
-hierarchy with only simple configurable metadata like _user name_. But sometimes
-you might want more, like the ability to add `benchmarks` stanza to your
-package. Generally, you don't want to have multiple templates that are just
-slightly different versions of one major template. `summoner` can also
-automatically create a GitHub repository for your new project, so it is
-somewhere in between the `cabal init` and `stack` templates, but with some extra
-features.
+你也可以选择使用 [`summoner`](https://github.com/kowainik/summoner) 工具创建项目。所有的 `stack` 模版都描述了一个固定的项目结构，同时提供的可配置元数据也仅有诸如 _user name_ 这样简单的信息。但是有时你可能想要的更多，比如可以在包里添加 `benchmarks` 这样的节配置(stanza)。通常来说你并不想要一堆仅对某个主模版做了轻微修改的多个模版。 `summoner` 可以自动为你的新项目创建一个 GitHub 仓库，所以它是介于 `cabal init` 和 `stack` 模版两者之间一种做法，同时也还有一些其它的功能。
 
 ### 项目结构
 
-The directory hierarchy for the default `stack` template looks like this:
+默认 `stack` 模版生成的项目目录结构大致如下：
 
 ```shell
 $ tree stack-example/
