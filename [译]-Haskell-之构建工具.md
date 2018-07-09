@@ -7,7 +7,7 @@ author: Dmitrii Kovanikov
 该文描述了两种管理和构建 Haskell 项目的主要方式，分别是使用 `cabal` 和 `stack` 构建工具。
 该文无意取代这两者任一之文档，亦非想囊括涵盖所有构建 Haskell 项目的方式方法。
 而是意图竭尽所能地给予初学者在如何创建以及构建一个简单的项目时以明确的操作步骤。目标是消除其迷思，尤以初涉 Haskell 者为要。
-虽然文档对于获取深层次的理解最有裨益，但偶尔你也需要一些更直给的内容把事情搞定。
+虽然官方文档对于获取深层次的理解最有裨益，但偶尔你也需要一些更直给的内容把事情搞定。
 
 ## 简介
 
@@ -276,17 +276,15 @@ $ cabal new-exec my-exe
 
 ### 安装
 
-You can find instructions for how to build `stack` at the beginning of the
-`stack` documentation:
+在 `stack` 官方文档的开头你可以找到如何构建 `stack` 的操作指南：
 
 * [https://docs.haskellstack.org/en/stable/README/#how-to-install](https://docs.haskellstack.org/en/stable/README/#how-to-install)
 
-You don't need to install `ghc` separately since `stack` will download a
-suitable compiler version for you.
+你并不需要单独安装 `ghc`，因为 `stack` 会给你下载一个配套的编译器。 
 
 #### Unix
 
-Installing `stack` on any unix system is really easy:
+在任何 unix 系统上安装 `stack` 都想当容易：
 
 ```shell
 $ curl -sSL https://get.haskellstack.org/ | sh
@@ -294,25 +292,21 @@ $ curl -sSL https://get.haskellstack.org/ | sh
 
 #### Windows
 
-For Windows, you can download the official binary directly from the website:
+对于 Windows 用户，可以从其网站直接下载官方的二进制版本：
 
 * [https://docs.haskellstack.org/en/stable/install_and_upgrade/#windows](https://docs.haskellstack.org/en/stable/install_and_upgrade/#windows)
 
 ### 初始化项目
 
-To create a new project named `stack-example` you run:
+创建一个名为 `stack-example` 的新项目，你可以执行：
 
 ```shell
 $ stack new stack-example
 ```
 
-> **NOTE:** To successfully finish the project initialization with `stack` your
-> working machine should have an internet connection since offline mode has not
-> been implemented yet.
+> **提示:** 为了能使用 `stack` 成功完成项目的初始化，你的机器需要联入互联网。因为目前还没有实现离线的版本。
 
-Unlike `cabal init` command `stack new` doesn't ask you any questions. It just
-creates the project according to a default template. However, you can specify an
-existing template (or even create your own one):
+与 `cabal init` 命令不同的是，`stack new` 并不会问你任何问题。它仅仅会按照一个默认的模版创建一个项目。然而你可以为其指定一个已有的模版（你其实也可以创建一个自己的模版）：
 
 * [commercialhaskell/stack-templates](https://github.com/commercialhaskell/stack-templates)
 
