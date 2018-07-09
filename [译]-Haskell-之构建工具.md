@@ -57,7 +57,7 @@ $ sudo apt update
 $ sudo apt install ghc-8.4.3 cabal-install-head
 ```
 
-> **注意:** 最好还是要安装 `cabal` HEAD 的版本，因其对我们接下来将用到的使用 `cabal` 来构建项目的命令有更好的支持。
+> **提示:** 最好还是要安装 `cabal` HEAD 的版本，因其对我们接下来将用到的使用 `cabal` 来构建项目的命令有更好的支持。
 
 你可以如下这般来检查一番安装好的这些预编译二进制的版本：
 
@@ -76,7 +76,7 @@ $ echo 'export PATH="$PATH:/opt/ghc/bin"' >> ~/.profile
 $ . ~/.profile
 ```
 
-#### Mac OS
+#### mac OS
 
 在 macOS 上获取 `cabal` 命令的话还是使用 [`brew`](https://brew.sh/) 就好：
 
@@ -107,14 +107,13 @@ $ cd cabal-example    # 进入到该文件夹
 $ cabal init          # 在该目录下初始化项目
 ```
 
-作为替代方案，你也可以选择 [`summoner`](https://github.com/kowainik/summoner) 这个工具。`summoner` 会为你生成比 `cabal init` 命令更多的内容，而且还不会问你一些啰嗦的问题。或许你的第一个 Haskell 项目还是用 `cabal init` 比较好，因为 `summoner` 毕竟还是需要先安装好才能用的。
+作为替代方案，你也可以选择 [`summoner`](https://github.com/kowainik/summoner) 这个工具。`summoner` 会为你生成比 `cabal init` 命令更多的内容，而且还不会问你一堆啰嗦的问题。或许你的第一个 Haskell 项目还是用 `cabal init` 比较好，因为 `summoner` 毕竟要先安装好才能用的。
 
 ### 项目结构
 
-If you’ve chosen to create `cabal-example` with `src` as a directory
+比如说你准备创建 `cabal-example` 这个项目，选择 `src` 作为源代码的目录。
 
-After initializing your package with name `cabal-example` which builds `Library`
-and has `src/` as code source directory, you will get the following structure:
+在你使用 `cabal-example` 作为名字，选择构建一个 `Library`，同时把 `src/` 作为源代码目录来初始化一个包项目之后，你会得到如下的目录结构：
 
 ```shell
 $ tree cabal-example
@@ -128,14 +127,11 @@ cabal-example/
 1 directory, 4 files
 ```
 
-`cabal-example.cabal` describes the structure of your package. Put your source
-code under the `src/` folder. Don’t worry about the `Setup.hs` file as it is not
-needed most of the time. You can ignore it or even delete it.
+`cabal-example.cabal` 描述了你这个包项目的结构。你要把你的源码放到 `src/` 这个文件夹里。不必关心那个 `Setup.hs` 文件，它大多时候基本没啥用，可以完全无视或是直接删了就完了。
 
 ### 构建项目
 
-To build your project, you need to have some code. Let's create a `Dummy.hs`
-file inside the `src/` directory with the following content:
+要构建这个项目，你得有几行代码才行。我们就在 `src/` 下面创建一个 `Dummy.hs` 文件，写入如下内容：
 
 ```haskell
 module Dummy where
@@ -144,54 +140,41 @@ inc :: Int -> Int
 inc x = x + 1
 ```
 
-After that, let’s replace this line inside `cabal-example.cabal`:
+然后把 `cabal-example.cabal` 中的这一行:
 
 ```cabal
   -- exposed-modules:
 ```
 
-with:
+替换为:
 
 ```cabal
   exposed-modules: Dummy
 ```
 
-to tell `cabal` that this module is now part of your package.
+这是告诉 `cabal` 该模块现在是你这个包的一部分。
 
-Then, you will need to update the Hackage index, so that `cabal` is aware of the
-most recent versions of the Haskell packages. To do so run this command from
-your package root directory:
+然后你需要更新一下 Hackage 的索引，这样的话 `cabal` 会获取到 Haskell 所有包的最新版本。为此你需要在项目根目录运行如下命令：
 
 ```shell
 $ cabal new-update
 ```
 
-You should run this command only in one of the following situations:
+你只能在如下情形之一时执行此命令：
 
-1. You’ve never run this command before.
-2. You’ve deleted the `~/.cabal` directory.
-3. You want to use a newer version of a library that has become available after
-   you last executed `cabal new-update`.
+1. 尚未运行过此命令。
+2. 你删除过 `~/.cabal` 这个文件夹。
+3. 在你上次执行过 `cabal new-update` 命令后，你想使用其中一个库的更新一些的版本。
 
-> **NOTE:** If something goes weirdly wrong when building dependencies (like
-> scary linker errors) then deleting the `~/.cabal` directory might help.
+> **提示:** 当构建依赖时出现了一些莫名其妙的错误(比如那些骇人的 linker 错误)， 这时删除 `~/.cabal` 文件夹可能会有效。
 
-Finally, to actually build the package, run the command:
+最后到了真正构建这个包的这一步了，执行命令：
 
 ```shell
 $ cabal new-build
 ```
 
-> **IMPORTANT NOTE:** `cabal` also has a `build` and `update` command
-> **without** the `new-` prefix. Don't use them! Use the commands with the
-> `new-` prefix instead: they just work better. Implementing proper build tool
-> is a really difficult task and it’s not immediately obvious how things should
-> be done. But this doesn’t mean that once you figure out a better way of doing
-> things you should implement it under the old interface. Package authors care
-> about their users: they keep the old way to build packages so people can
-> continue using it, even though the new proper way is available (through the
-> `new-` prefixed commands). Old commands will be replaced by new ones in
-> `cabal-3.0` and this prefix will be removed.
+> **重要提示:** `cabal` 还有两个**不带** `new-` 这个前缀的命令：`build` 和 `update`。千万莫用这两个命令！要用带 `new-` 前缀的：它们运行的更好。实现一个合适的构建工具的确是一个艰难的任务，不是一下子就可以很清晰认识到应该如何来把事情搞定。但这也不是说一旦你又找到一个更好的方式时依然把它实现在旧的接口上。包的作者们要为其用户多考虑：使用老套路构建包的人们还是可以继续使用，同时也用 `new-` 前缀的新命令提供了更正确方式。在 `cabal-3.0` 版本中老的命令会被新的命令替换掉，同时这些前缀也就被移除掉了。 
 
 ### 添加依赖
 
