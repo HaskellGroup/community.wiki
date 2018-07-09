@@ -232,7 +232,7 @@ $
 
 > **提示:** 在 cabal 格式规范中，诸如 `library`, `executable` 及其它的这些顶级区域部分的配置被称作 _节(stanza)_。
 
-我们通过在 `.cabal` 配置文件的结尾处添加如下的几行来说明一下如何配置一个可执行文件的这一节(stanza)。
+我们通过在 `.cabal` 配置文件的结尾处添加如下的几行来示范一下如何配置一个可执行文件的这一节(stanza)。
 
 ```haskell
 executable my-exe
@@ -241,7 +241,7 @@ executable my-exe
   default-language:    Haskell2010
 ```
 
-> **提示:** 我们把 `cabal-example` 添加到 `build-depends`，这样就可以使用来自 `library` 定义部分的函数了。此处不必为 `base` 添加版本限定，因其可以从 `cabal-example` 中获取到。
+> **提示:** 我们把 `cabal-example` 添加到 `build-depends`，这样就可以使用来自 `library` 一节中的函数了。此处不必为 `base` 添加版本限定，因其可以从 `cabal-example` 中获取到。
 
 接下来我们需要在项目根目录创建 `Main.hs` 文件。该文件除了必须包含一个 `main :: IO ()` 的函数外，其余的你想写啥都如君所愿的往里面写就是。发挥你的想象力吧！我反正就随便写了这么几行：
 
