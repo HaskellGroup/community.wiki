@@ -372,7 +372,7 @@ $ stack ls dependencies | grep random
 ```
 
 有时有的库可能在指定的 resolver 中并不存在。这样的话你需要在 `stack.yaml` 文件的 `extra-deps` 一栏中添加该库及其版本号。
-[查看示例](https://github.com/kowainik/summoner/blob/21c4bbf2888b232ee8937e0d880cb438d9514d81/stack.yaml#L3-L5).
+[查看示例](https://github.com/kowainik/summoner/blob/21c4bbf2888b232ee8937e0d880cb438d9514d81/stack.yaml#L3-L5)
 
 ### REPL 及可执行文件
 
