@@ -4,8 +4,6 @@
 
 翻译：[B1nj0y](https://github.com/gingerhot)
 
-
-
 # Haskell: Build Tools
 
 该文描述了两种管理和构建 Haskell 项目的主要方式，分别是使用 `cabal` 和 `stack` 构建工具。该文无意取代这两者任一之官方文档，亦非想囊括涵盖所有构建 Haskell 项目的方式方法。而是意图竭尽所能地给予初学者在如何创建以及构建一个简单的项目时以明确的操作步骤。目标是消除其迷思，尤以初涉 Haskell 者为要。虽然官方文档对于获取深层次的理解最有裨益，但偶尔你也需要一些更直给的内容把事情搞定。
@@ -403,5 +401,9 @@ $ stack exec name-of-my-executable
 * [phischu/fragnix](https://github.com/phischu/fragnix)
 * [nmattia/snack](https://github.com/nmattia/snack)
 * [mrkgnao/rien](https://github.com/mrkgnao/rien)
+
+## 译者补充
+
+译者根据本文建立的项目[示例](https://github.com/hskll/Haskell-build-tools-example)。
 
 tags: haskell, stack, cabal, build-tools, tutorial
