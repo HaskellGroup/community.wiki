@@ -355,13 +355,13 @@ $ stack build --test
 resolver: lts-11.14
 ```
 
-> **提示:** 仅此一行是 `stack.yaml` 对于 stack 在大多情形下能正常工作所必须的一行。默认的 `stack.yaml` 配置会包含大量多余的内容。除了这一行你可以放心的删除其余所有内容，除非你需要其它更高级的一些用法。
+> **提示:** 仅此一行是 `stack.yaml` 对于 `stack` 在大多情形下能正常工作所必须的一行。默认的 `stack.yaml` 配置会包含大量多余的内容。除了这一行你可以大胆地删除其余所有的内容，除非你需要其它更高级的一些用法。
 
 ### 添加依赖
 
 `stack` 添加依赖几乎和 `cabal` 一模一样：只需向 `build-depends` 一栏添加你需要的库就可以了。
 
-如果你对于 `build-depends` 中加入的包在你的项目里该使用哪个版本有所疑惑，可以打开 Stackage 网站，通过你在 `stack.yaml` 中指定的 resolver 来搜索你所需的库。举例说，本文中我们需要
+如果你对于 `build-depends` 中加入的包在你的项目里该使用哪个版本有所疑惑，可以打开 Stackage 网站，通过你在 `stack.yaml` 中指定的 resolver 来搜索你所需的库。举例说，本文中我们需要打开：
 
 * [https://www.stackage.org/lts-11.14](https://www.stackage.org/lts-11.14)
 
