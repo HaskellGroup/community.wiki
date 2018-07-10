@@ -330,72 +330,49 @@ stack-example/
 3 directories, 10 files
 ```
 
-Here you see that many more files were created for you than with `cabal`. Here
-are `library`, `executable` and `test-suite` stanzas added to the `.cabal` file
-with the corresponding Haskell code being put into the `src/`, `app/` and
-`test/` directories respectively.
+在此你发现 `stack` 会生成比 `cabal` 命令多得多的文件。`library`, `executable` 及 `test-suite` 等节配置被添加进 `.cabal` 文件中，同时与之相对应的 Haskell 代码会指定放入 `src/`, `app/` 和 `test/` 目录。
 
-The `stack.yaml` file contains some extra configuration for `stack`.
+`stack.yaml` 文件包含一些相对于 `stack` 而言额外的配置项。
 
-The `package.yaml` file contains the packages description in an alternative
-format that is used by [`hpack`](https://github.com/sol/hpack). TL;DR Instead of
-writing package description in `cabal` format you can write it in YAML and you
-get some extra features like automatic modules discovery. `hpack` then generates
-a `.cabal` file using information from `package.yaml`. But if you don't want to
-deal with `hpack` for now you can just delete `package.yaml` file.
+`package.yaml` 这个配置文件则包含了另一种格式对包的描述，该格式被用于 [`hpack`](https://github.com/sol/hpack)（长文慎入）。这样你则使用 YAML 替代 `cabal` 的格式来写包的描述文档，由此你还会获取到一些额外的特性，比如模块自动发现等。然后 `hpack` 会使用 `package.yaml` 中的信息生成一个 `.cabal` 的文档。但是如果你暂时还不想摆弄 `hpack` 的话你直接把 `package.yaml` 文件删了就行了。
 
 ### 构建项目
 
-Use the following command to build the project including `library`, `executable`
-and `test-suite` stanzas, and run tests as well.
+使用如下命令可以构建包含 `library`, `executable` 和 `test-suite` 节配置的项目，同时还可以运行测试。
 
 ```shell
 $ stack build --test
 ```
 
-`stack` will automatically download the proper GHC version during your first build.
+`stack` 在第一次运行构建时会自动下载正确的 GHC 版本。
+
 
 ### LTS resolver
 
-One of the main differences between `stack` and `cabal` is how they determine
-the proper version for package dependencies. They both use the `Cabal` library
-to parse `.cabal` files. However, `stack` uses the notion of LTS resolver. In
-simple words: resolver is just a Hackage snapshot where packages can work with
-each other smoothly. You can check `stack.yaml` file to see which resolver you
-use. Look for a line like this one:
+`stack` 和 `cabal` 最主要的区别在于，这两者如何确定正确的包依赖的版本。它们都使用 `Cabal` 库解析 `.cabal` 文件。然而 `stack` 使用了 LTS resolver 这样的一个概念。简而言之，resolver 就是一个 Hackage 快照，这个快照里的包之间可以愉快地共处。翻看一下 `stack.yaml` 配置文件，会看到大约这样的一行：
 
 ```haskell
 resolver: lts-11.14
 ```
 
-> **NOTE:** This is the only line in `stack.yaml` that is required for stack to
-> work in most cases. The default `stack.yaml` file will contain a lot of
-> redundant stuff. You can safely delete everything except this one line, unless
-> you need some more advanced usage.
+> **提示:** 仅此一行是 `stack.yaml` 对于 stack 在大多情形下能正常工作所必须的一行。默认的 `stack.yaml` 配置会包含大量多余的内容。除了这一行你可以放心的删除其余所有内容，除非你需要其它更高级的一些用法。
 
 ### 添加依赖
 
-Adding dependency for `stack` is almost the same as for `cabal`: you just add
-the library you want to the `build-depends` field.
+`stack` 添加依赖几乎和 `cabal` 一模一样：只需向 `build-depends` 一栏添加你需要的库就可以了。
 
-If you are wondering which version of the package from `build-depends` will be
-used in your project, you can open the Stackage web page with the resolver
-specified in your `stack.yaml` and search for the library you're interested in.
-For example, here we need
+如果你对于 `build-depends` 中加入的包在你的项目里该使用哪个版本有所疑惑，可以打开 Stackage 网站，通过你在 `stack.yaml` 中指定的 resolver 来搜索你所需的库。举例说，本文中我们需要
 
 * [https://www.stackage.org/lts-11.14](https://www.stackage.org/lts-11.14)
 
-You can also do this through the terminal. For instance, for the `random` library
-we can run:
+你也可以通过终端达成这个操作。比如，对于 `random` 库的话我们就运行：
 
 ```shell
 $ stack ls dependencies | grep random
 ```
 
-Sometimes a library might not be in the specified resolver. In that case, you
-need to add the library and its version to the `extra-deps` field inside
-`stack.yaml`.
-[See example here](https://github.com/kowainik/summoner/blob/21c4bbf2888b232ee8937e0d880cb438d9514d81/stack.yaml#L3-L5).
+有时有的库可能在指定的 resolver 中并不存在。这样的话你需要在 `stack.yaml` 文件的 `extra-deps` 一栏中添加该库及其版本号。
+[查看示例](https://github.com/kowainik/summoner/blob/21c4bbf2888b232ee8937e0d880cb438d9514d81/stack.yaml#L3-L5).
 
 ### REPL 及可执行文件
 
