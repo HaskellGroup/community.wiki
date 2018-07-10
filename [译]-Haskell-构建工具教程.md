@@ -1,6 +1,6 @@
 [原文 original](https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md) / [License](https://github.com/kowainik/kowainik.github.io/blob/develop/LICENSE)
 
-作者: Dmitrii Kovanikov    
+作者: [Dmitrii Kovanikov](https://github.com/ChShersh)    
 
 翻译：[B1nj0y](https://github.com/gingerhot)
 
