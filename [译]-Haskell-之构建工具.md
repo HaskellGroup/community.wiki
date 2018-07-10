@@ -304,7 +304,7 @@ $ stack new stack-example
 
 * [commercialhaskell/stack-templates](https://github.com/commercialhaskell/stack-templates)
 
-你也可以选择使用 [`summoner`](https://github.com/kowainik/summoner) 工具创建项目。所有的 `stack` 模版都描述了一个固定的项目结构，同时提供的可配置元数据也仅有诸如 _user name_ 这样简单的信息。但是有时你可能想要的更多，比如可以在包里添加 `benchmarks` 这样的节配置(stanza)。通常来说你并不想要一堆仅对某个主模版做了轻微修改的多个模版。 `summoner` 可以自动为你的新项目创建一个 GitHub 仓库，所以它是介于 `cabal init` 和 `stack` 模版两者之间一种做法，同时也还有一些其它的功能。
+你也可以选择使用 [`summoner`](https://github.com/kowainik/summoner) 工具创建项目。所有的 `stack` 模版都描述了一个固定的项目结构，同时提供的可配置元数据也仅有诸如 _user name_ 这样简单的信息。但是有时你可能想要的更多，比如可以在包里添加 `benchmarks` 这样的节配置(stanza)。通常来说你并不想要一堆仅对某个主模版做了轻微修改的多个模版。 `summoner` 可以自动为你的新项目创建一个 GitHub 仓库，所以它是介于 `cabal init` 和 `stack` 模版两者之间一种做法，同时也还有一些其它的特性。
 
 ### 项目结构
 
