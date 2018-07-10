@@ -1,6 +1,10 @@
-[original](https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md)
+[原文 original](https://github.com/kowainik/kowainik.github.io/blob/develop/posts/2018-06-21-haskell-build-tools.md) / [License](https://github.com/kowainik/kowainik.github.io/blob/develop/LICENSE)
 
-author: Dmitrii Kovanikov
+作者: Dmitrii Kovanikov    
+
+翻译：[B1nj0y](https://github.com/gingerhot)
+
+
 
 # Haskell: Build Tools
 
