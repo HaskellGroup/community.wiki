@@ -405,32 +405,25 @@ need to add the library and its version to the `extra-deps` field inside
 
 ### REPL 及可执行文件
 
-You can use `stack repl` command to launch the `ghci` inside your project.
+可以使用 `stack repl` 命令在项目内启动 `ghci` 命令行。
 
-Use the following command to run a specific executable stanza:
+使用如下命令运行一个指定节配置(stanza)的可执行文件：
 
 ```shell
 $ stack exec name-of-my-executable
 ```
 
-## 结论
+## 结语
 
-In conclusion, I want to say that workflows for `cabal` and `stack` might look
-very similar, but the ideas behind them are different. I recommend you to try
-both before sticking to one tool. And I hope the instructions above will help
-you to get started with creating Haskell projects!
+总结的话，我想说的是 `cabal` 和 `stack` 的工作流看起来的确很类似，但是其背后的思想却大不一样。我建议读者对两者都做一番尝试之后再决定用哪一个会更好。希望上面讲的这一波操作会对你开始创建 Haskell 项目有所帮助！
 
 ## 补充
 
-Useful addition to `cabal` and `stack` in terms of building tools is `nix`.
-[Nix](https://nixos.org/nix/) is also a very popular choice but it's not yet
-beginner friendly. If you are interested in knowing more about how to apply
-`nix` to Haskell, I suggest you read this tutorial:
+从构建工具这个角度说，对 `cabal` 以及 `stack` 的有益补充应该是 `nix`。[Nix](https://nixos.org/nix/) 虽然也是一个很流行的选择，但对初学者不够友好。如果你有志于学习更多如何将 `nix` 应用到 Haskell 的知识，我建议你阅读下面的教程：
 
 * [Gabriel439/haskell-nix](https://github.com/Gabriel439/haskell-nix)
 
-If you're interested in more experimental ways to build Haskell packages, you
-can check the following repositories:
+如果你对更多构建 Haskell 包的实验性方式有兴趣，可以查看下面这些项目：
 
 * [phischu/fragnix](https://github.com/phischu/fragnix)
 * [nmattia/snack](https://github.com/nmattia/snack)
