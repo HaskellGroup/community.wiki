@@ -404,6 +404,6 @@ $ stack exec name-of-my-executable
 
 ## 译者补充
 
-译者根据本文建立的项目[示例](https://github.com/hskll/Haskell-build-tools-example)。
+译者根据本文建立的项目[示例](https://github.com/hskll/haskell-build-tools-examples)。
 
 tags: haskell, stack, cabal, build-tools, tutorial
