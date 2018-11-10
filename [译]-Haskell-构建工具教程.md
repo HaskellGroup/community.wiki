@@ -72,7 +72,7 @@ $ echo 'export PATH="$PATH:/opt/ghc/bin"' >> ~/.profile
 $ . ~/.profile
 ```
 
-#### mac OS
+#### macOS
 
 在 macOS 上获取 `cabal` 命令的话还是使用 [`brew`](https://brew.sh/) 就好：
 
