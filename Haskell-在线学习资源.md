@@ -1,3 +1,8 @@
+### Wiki
+
+* [Wikibooks/Haskell(推荐)](https://en.wikibooks.org/wiki/Haskell)
+* [Haskell Wiki](https://wiki.haskell.org/)
+
 ### 书籍
 
 * [Haskell 趣学指南 英文版](http://learnyouahaskell.com/chapters)
