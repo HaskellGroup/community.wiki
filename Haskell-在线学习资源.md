@@ -9,7 +9,7 @@
 * [Haskell 趣学指南 中文版](https://learnyoua.haskell.sg/content/)
 * [Real World Haskell 英文版](http://book.realworldhaskell.org/read/)
 * [Real World Haskell 中文版](http://rwh.readthedocs.io/en/latest/)
-* [Haskell Language](https://riptutorial.com/ebook/haskell)
+* [Learning Haskell Language](https://riptutorial.com/ebook/haskell)
 
 ### 视频教程
 
