@@ -11,6 +11,10 @@
 * [Real World Haskell 中文版](http://rwh.readthedocs.io/en/latest/)
 * [Learning Haskell Language](https://riptutorial.com/ebook/haskell)
 
+### 在线教程
+
+* [Haskell by Example](http://lotz84.github.io/haskellbyexample/) 
+
 ### 视频教程
 
 * [一些国内社区活动的演讲视频](http://i.youku.com/i/UMTMxNzM0NDI3Ng==/playlists) （千人的优酷频道）
